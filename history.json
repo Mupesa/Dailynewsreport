@@ -1,9 +1,8 @@
 {
   "system_initialized": "2026-11-18",
-  "runs_count": 22,
-  "last_run_date": "2026-12-09",
+  "runs_count": 23,
+  "last_run_date": "2026-12-11",
   "recent_facts": [
-    "The \"Madman Theory\" proves that sometimes appearing irrational to your opponents is a more effective deterrent than showing your hand.",
     "The Dutch Tulipomania bubble is a historical myth; it was a small, niche trade that never caused a national economic collapse.",
     "The \"Great Filter\" theory suggests that civilizations either pass a near-impossible evolutionary bottleneck or go extinct, placing our current technological trajectory in a high-stakes, cosmic context.",
     "Insight on Philosophy & Counter-Intuitive Mental Models",
@@ -22,10 +21,10 @@
     "The Lindy Effect suggests that the longer an idea has already survived, the longer it is statistically likely to continue surviving in the future.",
     "The Cobra Effect demonstrates how incentivizing metrics rather than outcomes leads to systems that optimize for fraud instead of success.",
     "The Linguistic Inversion of Power dictates that true charisma is found in the radical simplification of complex ideas rather than the accumulation of jargon.",
-    "Insight on Psychology & Human Quirks"
+    "Insight on Psychology & Human Quirks",
+    "The Centipede Game paradox proves that 'perfect' rational strategy often leads to lower total outcomes than cooperative, long-term trust."
   ],
   "recent_themes": [
-    "2026-11-25: Game Theory & High-Stakes Strategy",
     "2026-11-26: Untold History & Secret Diplomatic Maneuvers",
     "2026-11-27: Macroeconomics, Commodities & Market Folklore",
     "2026-11-28: Frontier Science & Mind-Bending Cosmos",
@@ -38,7 +37,8 @@
     "2026-12-06: Frontier Science & Mind-Bending Cosmos",
     "2026-12-07: Philosophy & Counter-Intuitive Mental Models",
     "2026-12-08: The Art of Wit, Rhetoric & Charisma",
-    "2026-12-09: Psychology & Human Quirks"
+    "2026-12-09: Psychology & Human Quirks",
+    "2026-12-11: Game Theory & High-Stakes Strategy"
   ],
   "evolution_level": 4,
   "feedback_notes": [
