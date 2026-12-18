@@ -1,9 +1,8 @@
 {
   "system_initialized": "2026-11-18",
-  "runs_count": 29,
-  "last_run_date": "2026-12-17",
+  "runs_count": 30,
+  "last_run_date": "2026-12-18",
   "recent_facts": [
-    "The \"Ghost Diplomacy\" phenomenon reveals that authority is often a performative brand rather than an individual reality.",
     "The Dutch Tulipomania was likely a moralizing myth rather than a true economic collapse, proving that historical narratives often mask the reality of market incentives.",
     "Insight on Frontier Science & Mind-Bending Cosmos",
     "Insight on Philosophy & Counter-Intuitive Mental Models",
@@ -22,10 +21,10 @@
     "The universe's Laniakea supercluster is falling toward a 'Great Attractor' that we can never reach, mirroring the limits of human agency.",
     "The Ship of Theseus paradox proves we are not static objects but evolving patterns of information, meaning we have the agency to reinvent ourselves at any time.",
     "The Law of Banality suggests that true charisma is found in the ability to distill complex ideas into simple, sharp, and memorable insights.",
-    "The \"End of History Illusion\" reveals that humans at all ages recognize how much they evolved in the past decade, yet consistently and mistakenly predict their values and identity will remain static in the decade ahead."
+    "The \"End of History Illusion\" reveals that humans at all ages recognize how much they evolved in the past decade, yet consistently and mistakenly predict their values and identity will remain static in the decade ahead.",
+    "Insight on Game Theory & High-Stakes Strategy"
   ],
   "recent_themes": [
-    "2026-12-02: Game Theory & High-Stakes Strategy",
     "2026-12-04: Untold History & Secret Diplomatic Maneuvers",
     "2026-12-05: Macroeconomics, Commodities & Market Folklore",
     "2026-12-06: Frontier Science & Mind-Bending Cosmos",
@@ -38,7 +37,8 @@
     "2026-12-14: Frontier Science & Mind-Bending Cosmos",
     "2026-12-15: Philosophy & Counter-Intuitive Mental Models",
     "2026-12-16: The Art of Wit, Rhetoric & Charisma",
-    "2026-12-17: Psychology & Human Quirks"
+    "2026-12-17: Psychology & Human Quirks",
+    "2026-12-18: Game Theory & High-Stakes Strategy"
   ],
   "evolution_level": 5,
   "feedback_notes": [
