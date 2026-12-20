@@ -1,9 +1,8 @@
 {
   "system_initialized": "2026-11-18",
-  "runs_count": 31,
-  "last_run_date": "2026-12-19",
+  "runs_count": 32,
+  "last_run_date": "2026-12-20",
   "recent_facts": [
-    "Insight on Frontier Science & Mind-Bending Cosmos",
     "Insight on Philosophy & Counter-Intuitive Mental Models",
     "The Law of Triviality explains why groups obsess over minor details while ignoring complex, high-stakes problems.",
     "The IKEA Effect proves that humans irrationally overvalue anything they help create, a psychological quirk that is the master key to gaining influence and buy-in.",
@@ -22,10 +21,10 @@
     "The Law of Banality suggests that true charisma is found in the ability to distill complex ideas into simple, sharp, and memorable insights.",
     "The \"End of History Illusion\" reveals that humans at all ages recognize how much they evolved in the past decade, yet consistently and mistakenly predict their values and identity will remain static in the decade ahead.",
     "Insight on Game Theory & High-Stakes Strategy",
-    "The \"Diplomacy of Phantoms\" is the strategy of controlling an opponent by making them react to an inevitable, imaginary threat you've seeded in their mind."
+    "The \"Diplomacy of Phantoms\" is the strategy of controlling an opponent by making them react to an inevitable, imaginary threat you've seeded in their mind.",
+    "Gresham\u2019s Law of Information explains why high-nuance, high-value ideas are consistently driven out of the public consciousness by low-signal, high-emotion noise."
   ],
   "recent_themes": [
-    "2026-12-05: Macroeconomics, Commodities & Market Folklore",
     "2026-12-06: Frontier Science & Mind-Bending Cosmos",
     "2026-12-07: Philosophy & Counter-Intuitive Mental Models",
     "2026-12-08: The Art of Wit, Rhetoric & Charisma",
@@ -38,7 +37,8 @@
     "2026-12-16: The Art of Wit, Rhetoric & Charisma",
     "2026-12-17: Psychology & Human Quirks",
     "2026-12-18: Game Theory & High-Stakes Strategy",
-    "2026-12-19: Untold History & Secret Diplomatic Maneuvers"
+    "2026-12-19: Untold History & Secret Diplomatic Maneuvers",
+    "2026-12-20: Macroeconomics, Commodities & Market Folklore"
   ],
   "evolution_level": 5,
   "feedback_notes": [
