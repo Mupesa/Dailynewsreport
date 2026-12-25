@@ -1,9 +1,8 @@
 {
   "system_initialized": "2026-11-18",
-  "runs_count": 36,
-  "last_run_date": "2026-12-24",
+  "runs_count": 37,
+  "last_run_date": "2026-12-25",
   "recent_facts": [
-    "Insight on Untold History & Secret Diplomatic Maneuvers",
     "Insight on Macroeconomics, Commodities & Market Folklore",
     "The Lindy Effect suggests that the longer an idea has already survived, the longer it is statistically likely to continue surviving in the future.",
     "The Cobra Effect demonstrates how incentivizing metrics rather than outcomes leads to systems that optimize for fraud instead of success.",
@@ -22,10 +21,10 @@
     "Insight on Frontier Science & Mind-Bending Cosmos",
     "The Paradox of Tolerance proves that to sustain an open society, one must be strategically intolerant of those who seek to dismantle it.",
     "The rhetorical device of 'apophasis' allows you to control a narrative by explicitly stating you won't mention a topic, forcing your audience to focus on it intensely.",
-    "The IKEA Effect explains why we irrationally overvalue our own work, leading us to defend failing projects simply because we built them."
+    "The IKEA Effect explains why we irrationally overvalue our own work, leading us to defend failing projects simply because we built them.",
+    "The Schelling Point explains why humans can coordinate complex actions without communication by gravitating toward the most culturally \"obvious\" outcome."
   ],
   "recent_themes": [
-    "2026-12-11: Game Theory & High-Stakes Strategy",
     "2026-12-12: Untold History & Secret Diplomatic Maneuvers",
     "2026-12-13: Macroeconomics, Commodities & Market Folklore",
     "2026-12-14: Frontier Science & Mind-Bending Cosmos",
@@ -38,7 +37,8 @@
     "2026-12-21: Frontier Science & Mind-Bending Cosmos",
     "2026-12-22: Philosophy & Counter-Intuitive Mental Models",
     "2026-12-23: The Art of Wit, Rhetoric & Charisma",
-    "2026-12-24: Psychology & Human Quirks"
+    "2026-12-24: Psychology & Human Quirks",
+    "2026-12-25: Game Theory & High-Stakes Strategy"
   ],
   "evolution_level": 6,
   "feedback_notes": [
