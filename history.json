@@ -1,9 +1,8 @@
 {
   "system_initialized": "2026-11-18",
-  "runs_count": 43,
-  "last_run_date": "2027-01-01",
+  "runs_count": 44,
+  "last_run_date": "2027-01-02",
   "recent_facts": [
-    "Insight on Untold History & Secret Diplomatic Maneuvers",
     "Gresham's Law explains why nuanced, high-value ideas are silenced in noisy environments, just as debased currency drives gold out of circulation.",
     "The universe's Laniakea supercluster is falling toward a 'Great Attractor' that we can never reach, mirroring the limits of human agency.",
     "The Ship of Theseus paradox proves we are not static objects but evolving patterns of information, meaning we have the agency to reinvent ourselves at any time.",
@@ -22,10 +21,10 @@
     "The Laniakea Supercluster reveals that our entire galaxy is being pulled toward a mysterious \"Great Attractor,\" illustrating the power of invisible forces.",
     "The Ship of Theseus paradox proves we are not static objects but evolving patterns, granting us the power to rewrite our identities at will.",
     "Insight on The Art of Wit, Rhetoric & Charisma",
-    "Insight on Psychology & Human Quirks"
+    "Insight on Psychology & Human Quirks",
+    "The Madman Theory explains how appearing irrational is a potent strategic tool to force opponents into submission by eliminating their ability to predict your next move."
   ],
   "recent_themes": [
-    "2026-12-18: Game Theory & High-Stakes Strategy",
     "2026-12-19: Untold History & Secret Diplomatic Maneuvers",
     "2026-12-20: Macroeconomics, Commodities & Market Folklore",
     "2026-12-21: Frontier Science & Mind-Bending Cosmos",
@@ -38,7 +37,8 @@
     "2026-12-29: Frontier Science & Mind-Bending Cosmos",
     "2026-12-30: Philosophy & Counter-Intuitive Mental Models",
     "2026-12-31: The Art of Wit, Rhetoric & Charisma",
-    "2027-01-01: Psychology & Human Quirks"
+    "2027-01-01: Psychology & Human Quirks",
+    "2027-01-02: Game Theory & High-Stakes Strategy"
   ],
   "evolution_level": 7,
   "feedback_notes": [
